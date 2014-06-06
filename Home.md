@@ -1,6 +1,9 @@
 
 # vecnik use cases
 
+### points
+https://viz2.cartodb.com/viz/fa3a62aa-ed63-11e3-a243-0e10bcd91c2b/map
+
 ### lines
 https://viz2.cartodb.com/viz/78c9ecce-ed61-11e3-b81e-0e73339ffa50/map
 
