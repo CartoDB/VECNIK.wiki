@@ -34,7 +34,7 @@ https://viz2.cartodb.com/viz/f174c730-ed60-11e3-8ff3-0edbca4b5057/map
         })
 ```
 
-    - filtering
+  - filtering
 
 ```
         layer.filter({ region: 150 }).fadeOut()
