@@ -51,8 +51,14 @@ https://viz2.cartodb.com/viz/3fb1361a-ed5f-11e3-abe6-0e230854a1cb/map
 
 - tasks to perform:
   - show/hide part of the polygons:
+```
     layer.filter(function(f) { f.aland10 < 17397316751 }).fadeOut()
+```
   - polygon outline highlight on hover
   - change style:
+
+```
     layer.filter(function(f) { f.aland10 < 17397316751 }).animate().style('polygon-fill', #333);
+
     //animate from current color to #333
+```
