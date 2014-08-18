@@ -3,10 +3,10 @@
 these are a few use cases created from cartodb, we should support them. For the momento there is not one with labels. In some of them there is some small pieces of code to explain what the user should be able to do
 
 ### points
-*NEW* http://cartodb.github.io/VECNIK/examples/points.html
+**NEW** http://cartodb.github.io/VECNIK/examples/points.html
 
 ### lines
-*NEW* https://viz2.cartodb.com/viz/78c9ecce-ed61-11e3-b81e-0e73339ffa50/map
+**NEW** http://cartodb.github.io/VECNIK/examples/lines.html
 
 ### lines with complex style
 http://cartodb.github.io/VECNIK/examples/network.html
@@ -19,7 +19,7 @@ http://cartodb.github.io/VECNIK/examples/network.html
 ```
 
 ### bubble map
-*NEW* http://cartodb.github.io/VECNIK/examples/bubble.html
+**NEW** http://cartodb.github.io/VECNIK/examples/bubble.html
 
 - task to perform:
 
@@ -44,10 +44,10 @@ http://cartodb.github.io/VECNIK/examples/network.html
 ### medium polygon with category map
 the thing with this dataset is that russia polygon is inside a lot of tiles
 
-*NEW* http://cartodb.github.io/VECNIK/examples/polygons.html
+**NEW** http://cartodb.github.io/VECNIK/examples/polygons.html
 
 ### huge polygons choropleth
-*NEW* http://cartodb.github.io/VECNIK/examples/choropleth.html
+**NEW** http://cartodb.github.io/VECNIK/examples/choropleth.html
 
 - tasks to perform:
   - show/hide part of the polygons:
@@ -64,5 +64,4 @@ the thing with this dataset is that russia polygon is inside a lot of tiles
 ```
 
 ### density 
-https://viz2.cartodb.com/viz/6a6e5e7e-23be-11e4-af57-0edbca4b5057/map
-
+**NEW** http://cartodb.github.io/VECNIK/examples/density.html
