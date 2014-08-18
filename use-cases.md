@@ -42,12 +42,11 @@ http://cartodb.github.io/VECNIK/examples/network.html
 
 
 ### medium polygon with category map
-
 the thing with this dataset is that russia polygon is inside a lot of tiles
+
 *NEW* http://cartodb.github.io/VECNIK/examples/polygons.html
 
 ### huge polygons choropleth
-
 *NEW* http://cartodb.github.io/VECNIK/examples/choropleth.html
 
 - tasks to perform:
@@ -65,5 +64,5 @@ the thing with this dataset is that russia polygon is inside a lot of tiles
 ```
 
 ### density 
-
 https://viz2.cartodb.com/viz/6a6e5e7e-23be-11e4-af57-0edbca4b5057/map
+
