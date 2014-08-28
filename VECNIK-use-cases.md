@@ -1,6 +1,6 @@
-# vecnik use cases
+## VECNIK use cases
 
-these are a few use cases created from cartodb, we should support them. For the momento there is not one with labels. In some of them there is some small pieces of code to explain what the user should be able to do
+These are a few use cases created from cartodb, we should support them. For the momento there is not one with labels. In some of them there is some small pieces of code to explain what the user should be able to do
 
 ### points
 http://cartodb.github.io/VECNIK/examples/points.html
