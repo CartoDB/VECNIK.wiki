@@ -1,5 +1,12 @@
 
-# vecnik use cases
+
+**==> This is now covered by [use cases page](https://github.com/CartoDB/VECNIK/wiki/use-cases)**
+
+
+
+***
+
+## vecnik use cases
 
 ### points
 https://viz2.cartodb.com/viz/fa3a62aa-ed63-11e3-a243-0e10bcd91c2b/map
