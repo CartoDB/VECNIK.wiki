@@ -28,6 +28,7 @@ https://viz2.cartodb.com/viz/f174c730-ed60-11e3-8ff3-0edbca4b5057/map
 - task to perform:
 
     - on hover
+```
         layer.on('mouseover', function() {
             this.animate().scale(3) // bubble size * 3
         })
@@ -35,11 +36,12 @@ https://viz2.cartodb.com/viz/f174c730-ed60-11e3-8ff3-0edbca4b5057/map
         layer.on('mouseout', function() {
             this.animate().scale(1) // original size
         })
-
+```
     - filtering
 
+```
         layer.filter({ region: 150 }).fadeOut()
-
+```
 
 
 ### medium polygon with category map
@@ -52,8 +54,9 @@ https://viz2.cartodb.com/viz/3fb1361a-ed5f-11e3-abe6-0e230854a1cb/map
 
 - tasks to perform:
   - show/hide part of the polygons:
-    layer.filter(function(f) { f.aland10 < 17397316751 }).fadeOut()
+
+    `layer.filter(function(f) { f.aland10 < 17397316751 }).fadeOut()`
   - polygon outline highlight on hover
   - change style:
-    layer.filter(function(f) { f.aland10 < 17397316751 }).animate().style('polygon-fill', #333);
+    `layer.filter(function(f) { f.aland10 < 17397316751 }).animate().style('polygon-fill', #333);`
     //animate from current color to #333
